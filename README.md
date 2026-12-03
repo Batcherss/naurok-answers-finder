@@ -1,11 +1,18 @@
-# InRoute Helper - Naurok Helper
-<img src="./assets/banner.png" width="480"/>
-[![Support on Donatello](https://img.shields.io/badge/Donatello-Support_Project-111111?style=for-the-badge&logo=ko-fi&logoColor=white)](https://donatello.to/inroute)
-
-InRoute Helper - Помощник с помощью которого можно с легкостью проходить задания.  
-Всё для студентов.
-
-Язык / Мова: **Русский** | [Українська](./README_UA.md) | [Галерея](./GALLERY.md)
+<div align="center">
+  <h1>InRoute Helper - Naurok Helper</h1>
+  <img src="./assets/banner.png" width="480" alt="InRoute Helper Banner" />
+  <br><br>
+  <a href="https://donatello.to/inroute">
+    <img src="https://img.shields.io/badge/Donatello-Support_Project-111111?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Support on Donatello" />
+  </a>
+  <p>
+    InRoute Helper - Помощник с помощью которого можно с легкостью проходить задания.<br>
+    Всё для студентов.
+  </p>
+  <p>
+    Язык / Мова: <b>Русский</b> | <a href="./README_UA.md">Українська</a> | <a href="./GALLERY.md">Галерея</a>
+  </p>
+</div>
 
 <img src="./assets/functions.jpg" width="480"/>
 
