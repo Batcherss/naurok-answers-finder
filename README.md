@@ -3,6 +3,7 @@
 
 InRoute Helper - Помощник с помощью которого можно с легкостью проходить задания.  
 Всё для студентов.
+[![Support on Donatello](https://img.shields.io/badge/Donatello-Support_Project-111111?style=for-the-badge&logo=ko-fi&logoColor=white)](https://donatello.to/inroute)
 
 Язык / Мова: **Русский** | [Українська](./README_UA.md) | [Галерея](./GALLERY.md)
 
@@ -69,8 +70,9 @@ InRoute Helper - Помощник с помощью которого можно 
 
 ---
 
-### Цена
 <img src="./assets/price.jpg" width="480"/>
+
+Продукт бесплатный - но его сурс не, конечно, кто умеет деобф тот возьмёт, я не против
 
 | Параметр | Детали |
 |---|---|
