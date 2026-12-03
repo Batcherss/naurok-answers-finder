@@ -48,7 +48,7 @@
     Жизненный цикл расширения в реальном времени: внедрение кода, анализ вопросов с помощью <b>VLM</b> и обход ограничений в рабочей тестовой среде.
   </p>
   <br>
-  <img src="./assets/demo.gif" alt="Full Extension Walkthrough" width="760" />
+  <img src="./assets/dem1.gif" alt="Full Extension Walkthrough" width="760" />
   <br><br>
   <a href="./README.md">
     <img src="https://img.shields.io/badge/←_Вернуться_на_главную-111111?style=for-the-badge" alt="Return to Main Page" />
